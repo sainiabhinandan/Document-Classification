@@ -1,0 +1,27 @@
+{
+  "input_file": "C:\\myProject\\simpleversion\\data\\Prova Tecnica – Document Classifier API (1).pdf",
+  "extraction_metadata": {
+    "source_type": "pdf",
+    "page_count": 5,
+    "direct_text_chars": 7736,
+    "ocr_used": false
+  },
+  "category": "other",
+  "fields": {},
+  "evidence_keywords": [
+    "Prova Tecnica",
+    "Backend & AI Engineer",
+    "Scenario",
+    "classificazione",
+    "estrazione dei dati"
+  ],
+  "confidence": "medium",
+  "heuristic_details": {
+    "text_length": 7736,
+    "expected_fields": 0,
+    "filled_fields": 0,
+    "field_coverage": 0.0,
+    "classification_consistent": true
+  },
+  "text_preview": "Prova Tecnica – Backend & AI Engineer\nScenario\nUn'azienda gestisce il distacco di lavoratori in ambito UE. Ogni pratica comporta la\nricezione di decine di documenti eterogenei (contratti, buste paga, documenti d'identità,\nmoduli fiscali, fatture). Attualmente la classificazione e l'estrazione dei dati avviene\nmanualmente.\nTi chiediamo di costruire un prototipo funzionante di un servizio che classifichi\nautomaticamente i documenti in arrivo ed estragga i campi chiave, utilizzando un modello\ndi linguaggio.\n1 · Obiettivo del progetto\nCostruire una API REST che esponga i seguenti endpoint:\nPOST /a"
+}
